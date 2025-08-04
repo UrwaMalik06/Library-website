@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Events</title>
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    body {
+      background-color: #e0f7fa; /* Light sea green background */
+      color: #e9f0ef; /* Dark teal text */
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background-color: #0097a7; /* Sea green header */
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .event-card {
+      margin-bottom: 20px;
+      background-color: #bd5a5a;
+      border: none;
+      transition: transform 0.3s;
+    }
+    .event-card:hover {
+      transform: scale(1.03);
+    }
+    .btn-primary {
+      background-color: #00796b;
+      border: none;
+    }
+    .btn-primary:hover {
+      background-color: #000000;
+    }
+    .registration-form {
+      background-color: #ffffff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Library Events</h1>
+  <nav>
+    <a href="index.html" class="text-white mr-3">Home</a>
+    <a href="events.html" class="text-white mr-3">Events</a>
+    <a href="contact.html" class="text-white">Contact</a>
+  </nav>
+</header>
+
+<div class="container mt-5">
+  <h2 class="text-center mb-4">Upcoming Events</h2>
+  <div class="row">
+    <!-- Example Event -->
+    <div class="col-md-4">
+      <div class="card event-card">
+        <div class="card-body">
+          <h5 class="card-title">Poetry Slam Night</h5>
+          <h6 class="card-subtitle mb-2 text-muted">Date: Sept 10, 2025</h6>
+          <p class="card-text">Join us for an evening of powerful performances by local poets.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Add more event cards here -->
+  </div>
+      <a href="register.html" class="btn btn-primary">Register Now</a>
+
+    </form>
+  </div>
+</div>
+
+<footer class="text-center mt-5 p-3 bg-dark text-white">
+  <p>&copy; 2023 Community Library | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
